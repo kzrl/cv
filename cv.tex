@@ -1,0 +1,101 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{hyperref}
+\usepackage{bookmark}
+\usepackage{array}
+
+\hypersetup{
+  colorlinks   = true, 
+  urlcolor     = blue, 
+  linkcolor    = blue, 
+  citecolor    = red 
+}
+
+\begin{document}
+
+\begin{center}
+{\LARGE \bf Karl Cordes}\\
+\href{mailto:karl@cordes.com.au}{karl@cordes.com.au} | +61415397713   
+\end{center}
+
+\section*{Professional Summary}
+\begin{flushleft}
+I have spent over ten years building and running large-scale cloud infrastructure, most recently at Atlassian and CBA. I love to reduce operational toil through automation and build systems which are simple to understand and operate. I also enjoy the social side of engineering -- whether that's dropping into different teams to help them work through a technical problem, or speaking at meetups to share what I've learned.
+\end{flushleft}
+
+\section*{Technical Skills}
+\begin{tabular}{@{}p{0.3\linewidth}p{0.65\linewidth}@{}}
+\textbf{Languages:} & Go, Java, TypeScript, Python, JavaScript\\
+\textbf{Cloud \& Infra:} & AWS, Kubernetes, Helm, Terraform, Docker, Ansible, CI/CD\\
+\textbf{Observability:} & Prometheus, Mimir, Grafana, OpenTelemetry, SLO/SLI Design\\
+\textbf{Databases \& OS:} & PostgreSQL (RDS), MySQL, Redis, Linux (RHEL, Debian)\\
+\textbf{AI Engineering:} & Local LLM Deployment (Gemma, Qwen), llama.cpp\\
+\end{tabular}
+
+\section*{Professional Experience}
+
+\subsection*{Commonwealth Bank of Australia}
+\textbf{Senior Site Reliability Engineer} \hfill February 2025 - Present
+\begin{itemize}
+  \item \textbf{Team Enablement:} Acted as an internal consultant for various engineering teams across the Retail Bank, helping them improve their reliability and guide technical decisions.
+  \item \textbf{Observability Platforms:} Contributed to the design and delivery of a centralised Prometheus and Mimir observability platform, enabling retail product teams to adopt it.
+  \item \textbf{Developer Tooling:} Built a TypeScript Observability SDK that simplified instrumentation and helped standardise telemetry across both new and legacy services.
+  \item \textbf{Reliability Practices:} Partnered with product teams to define, implement, and track Service Level Objectives (SLOs) to drive proactive reliability.
+  \item \textbf{Operational Health:} Led post-incident reviews and evaluated service readiness to ensure consistent observability and improve reliability.
+\end{itemize}
+
+\subsection*{Atlassian}
+\textbf{Senior Site Reliability Engineer (Jira Cloud)} \hfill January 2024 - November 2024
+\begin{itemize}
+  \item \textbf{Core Infrastructure:} Managed and optimised large-scale PostgreSQL RDS infrastructure powering Jira Cloud to meet strict availability targets.
+  \item \textbf{Compliance Engineering:} Led the update and migration of monitoring tools (TypeScript, Terraform, Python) to work within regulated AWS GovCloud regions.
+  \item \textbf{Resilience:} Directed incident postmortems for high-severity outages and drove follow up actions to reduce risk of reoccurrence.
+\end{itemize}
+
+\textbf{Senior Systems Engineer} \hfill 2020 - 2024
+\begin{itemize}
+  \item \textbf{Data Scalability:} Tuned performance and table partitioning for a Postgres database handling 1 billion+ email events per month.
+  \item \textbf{Tooling \& Support:} Developed self-service email delivery troubleshooting tools and documentation that significantly reduced the operational load of the support team.
+  \item \textbf{Cloud Services:} Built and maintained features for Atlassian's outbound email service service as part of a rewrite running on AWS serverless infrastructure.
+\end{itemize}
+
+\textbf{Systems Engineer} \hfill 2018 - 2020
+\begin{itemize}
+  \item Contributed to the design and helped build Atlassian’s centralised outbound cloud email service, setting operational standards for product email delivery.
+  \item Built Mailtracker using Go and PostgreSQL to ingest and store high-volume, real-time event logs for troubleshooting email delivery problems.
+\end{itemize}
+
+\textbf{Site Reliability Engineer} \hfill May 2015 - 2018  
+\begin{itemize}
+  \item Designed and built a canary host automation service that reduced deployment risk by limiting the blast-radius of bugs hitting production.
+  \item Wrote automation tools in Go and Python to eliminate repetitive manual work and reduce engineering toil.
+  \item Migrated legacy bare-metal application workloads to AWS cloud environments.
+  \item Worked a 24x7 rotating on-call roster, managing and mitigating customer-impacting production incidents.
+\end{itemize}
+
+\subsection*{Yahoo7}  
+\textbf{Service Engineer} \hfill April 2014 - April 2015
+\begin{itemize}
+  \item Managed deployment pipelines, working with developers to ensure scheduled production releases didn't impact service availability.
+  \item Patched critical security vulnerabilities (Heartbleed, Ghost, Shellshock) across hundreds of Linux production servers.
+\end{itemize}
+
+\subsection*{Tectonic Digital}
+\textbf{Web Developer} \hfill December 2011 - February 2014  
+\begin{itemize}
+  \item Built a wide variety of client web applications using PHP (Laravel, WordPress), JavaScript (AngularJS), and Ruby on Rails.
+  \item Designed and built custom PHP and MySQL hosting infrastructure on AWS OpsWorks using Chef configuration management.
+\end{itemize}
+
+\subsection*{CMC Technologies}
+\textbf{Web Application Developer \& Linux Systems Administrator} \hfill 2007 - 2011
+\begin{itemize} 
+  \item Designed and built a custom CRM, document generation, and email processing web application to streamline core sales pipelines.
+  \item Procured, hardened, and maintained Linux servers running line-of-business applications.
+\end{itemize}
+
+\section*{Education}
+\textbf{Bachelor of Science in Computer Science} \hfill 2007 - 2010\\
+University of New South Wales 
+
+\end{document}
