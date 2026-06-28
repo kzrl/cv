@@ -1,0 +1,117 @@
+/* CV Styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 11pt;
+  line-height: 1.5;
+  color: #1a1a1a;
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0.8in;
+}
+
+/* Title */
+#title-block-header h1 {
+  font-size: 20pt;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+#title-block-header p {
+  text-align: center;
+  font-size: 11pt;
+  margin: 0.2em 0;
+}
+
+#title-block-header a {
+  color: #0066CC;
+  text-decoration: none;
+}
+
+#title-block-header a:hover {
+  text-decoration: underline;
+}
+
+/* Headings */
+h1 {
+  font-size: 14pt;
+  font-weight: bold;
+  border-bottom: 1px solid #333;
+  padding-bottom: 0.2em;
+  margin-top: 1.2em;
+  margin-bottom: 0.4em;
+}
+
+h2 {
+  font-size: 12pt;
+  font-weight: bold;
+  margin-top: 1em;
+  margin-bottom: 0.3em;
+}
+
+/* Skills table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.5em 0;
+  table-layout: fixed;
+}
+
+table td {
+  vertical-align: top;
+  padding: 0.15em 0.3em;
+}
+
+table td:first-child {
+  font-weight: bold;
+}
+
+/* Job titles and dates */
+.job-title {
+  font-weight: bold;
+  font-size: 11pt;
+}
+
+.date-range {
+  font-style: italic;
+}
+
+/* Lists */
+ul {
+  margin: 0.3em 0;
+  padding-left: 1.5em;
+}
+
+ul li {
+  margin-bottom: 0.3em;
+}
+
+ul li strong {
+  font-weight: bold;
+}
+
+/* Links */
+a {
+  color: #0066CC;
+  text-decoration: none;
+}
+
+/* Print styles */
+@media print {
+  body {
+    max-width: none;
+    padding: 0;
+  }
+
+  a {
+    color: #1a1a1a;
+  }
+
+  a[href]:after {
+    content: none;
+  }
+}

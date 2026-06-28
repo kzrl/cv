@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+
+# Generated output
+*.pdf
+*.html
+
+# LaTeX intermediate files
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+
+# OS metadata
+.DS_Store
+# Emacs temp files
+*~

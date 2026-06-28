@@ -1,0 +1,22 @@
+$if(title)$
+<div id="title-block-header">
+  $if(title)$
+  <h1>$title$</h1>
+  $endif$
+  $if(subtitle)$
+  <p>$for(subtitle)$$subtitle$$if(forloop.last)$$else$<br/>$endif$$endfor$</p>
+  $endif$
+</div>
+$endif$
+
+$for(include-before)$
+$include-before$
+
+$endfor$
+
+$body$
+
+$for(include-after)$
+$include-after$
+
+$endfor$

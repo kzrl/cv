@@ -1,23 +1,31 @@
-# CV — Karl Cordes
+# Karl Cordes's CV
 
-This directory contains the LaTeX source for my CV.
+This directory contains the source for my CV in [Pandoc Markdown](https://pandoc.org/) format.
 
 ## Requirements
 
-- [TeX Live](https://www.tug.org/texlive/) (or a full TeX distribution)
+- [Pandoc](https://pandoc.org/)
+- [TeX Live](https://www.tug.org/texlive/) (for PDF output)
+- `make`
 
 ## Generating the PDF
 
-From this directory, run:
-
 ```bash
-pdflatex cv.tex
+make pdf
 ```
 
-This produces `cv.pdf` in one pass (the `bookmark` package handles PDF outline bookmarks correctly on the first run).
-
-### One-liner for fresh builds
+## Generating HTML
 
 ```bash
-rm -f *.aux *.log *.out && pdflatex cv.tex
+make html
+```
+
+## Editing
+
+Edit `cv.md` both `make pdf` and `make html` read from the same source.
+
+## Clean
+
+```bash
+make clean
 ```
