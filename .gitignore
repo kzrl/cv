@@ -4,6 +4,7 @@
 # Generated output
 *.pdf
 *.html
+!cv.html
 
 # LaTeX intermediate files
 *.aux
@@ -11,6 +12,8 @@
 *.out
 *.bbl
 *.blg
+*.css
+!cv.css
 *.synctex.gz
 
 # OS metadata

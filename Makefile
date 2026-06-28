@@ -7,7 +7,6 @@ SRC = cv.md
 pdf: $(SRC)
 	pandoc $(SRC) \
 		--pdf-engine=pdflatex \
-		--template=cv-pdf.latex \
 		-o cv.pdf
 	@echo "Built cv.pdf"
 
